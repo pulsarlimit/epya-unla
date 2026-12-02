@@ -3,7 +3,7 @@
 algoritmo ejercicio_02
 	definir radio como real;
 	
-	escribir "Ingrese el Radio:";
+	escribir sin saltar "Ingrese el Radio: ";
 	leer radio;
 	
 	escribir "Area:", (pi * radio^2);

@@ -12,7 +12,7 @@ algoritmo ejercicio_03
 	escribir sin saltar"Ingrese el Cateto mayor: ";
 	leer cateto_mayor;
 	
-	hipotenusa <- RC(cateto_menor^2 + cateto_mayor^2);
+	hipotenusa <- rc(cateto_menor^2 + cateto_mayor^2);
 	area <- (cateto_menor * cateto_mayor) / 2;
 	perimetro <- (cateto_menor + cateto_mayor + hipotenusa);
 	
